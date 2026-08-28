@@ -124,6 +124,15 @@ data:
   image_extension: [".jpg", ".jpeg", ".png"]
 ```
 
+## Screenshots
+
+<img width="1302" height="207" alt="image" src="https://github.com/user-attachments/assets/79d35195-bf32-4dea-bb7e-5d16450e64e7" />
+
+<img width="1290" height="120" alt="image" src="https://github.com/user-attachments/assets/2ac09174-f871-40f3-b71f-140e2398faef" />
+
+
+
+
 ## Notes for Deployment
 
 - Do not commit model weights, local datasets, generated metadata, or secrets.
